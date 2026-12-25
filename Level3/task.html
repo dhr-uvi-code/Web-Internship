@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level3 Task1-Gallery & Slideshow</title>
+
+    <style>
+        body{
+            background-color:#bdffac;
+            font-family: Arial, Helvetica, sans-serif;
+            /* margin: 30px; */
+            line-height: 1.6;
+            box-sizing: border-box;
+            margin: 0%;
+            padding: 0%;
+        }
+        ul.nav {
+            background-color:#9cfabb;
+            padding: 0;
+            margin: 0;
+            overflow: hidden;
+            list-style: none;
+            width: 100%;
+            height: auto;
+        }     
+        ul.nav li{
+            float:left;
+        }
+        ul.nav li img {
+            width: 165px;
+            height: 60px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            padding: 0;
+            margin:0;
+        }       
+        ul.nav li a{
+            display: flex;
+            color:#0d0c0c;
+            text-decoration: none;
+            text-align: center;
+            padding:0px 15px;
+            font-size: 17px;
+            height: 60px;
+            align-items: center;
+        }
+        ul.nav li a:hover:not(.active){
+            background-color: #ff7a7a;
+            text-decoration: underline;
+        }
+        /* h2{
+            margin-top:5px ;
+            margin-left: 10px;
+        } */
+        h2 {
+            margin-bottom: 5px;
+        }   
+        .gallery{
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-left: 10px;
+           
+        }
+        .gallery img{
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            margin: 8px;
+            margin-top:0;   
+            margin-left: 20px;
+            cursor:pointer;
+            border:2px solid #000000;
+            border-radius: 7px;
+            transition: transform 6s ease;
+        }
+        .gallery img:focus{
+            transform: scale(1.2);
+            z-index:10;
+            position:relative;
+            outline:none;
+            border-color: #1a0202;
+        }
+        .slides {
+           width:400px ;
+           height: 250px;
+           overflow: hidden;
+           border: 2px solid #333;
+           position: relative;
+           margin-left: 30px;
+        }
+        .slides img{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            animation: show 9s infinite;
+            /* flex-shrink: 0; */
+        }
+        .slides img:nth-child(1){animation-delay: 0s;}
+        .slides img:nth-child(2){animation-delay: 4s;}
+        .slides img:nth-child(3){animation-delay: 8s;}
+        @keyframes show {
+            0%,33%{
+                opacity: 1;
+            }
+            34% ,100%{
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <ul class="nav">
+        <li><img src="../logo.png" alt="image can't display"></li>
+        <li><a href="../Level1/task1.html">Level1</a></li>
+        <li><a href="task2.html">Task2</a></li>
+
+    </ul>
+    <h1 style="margin: 5px;margin-left: 5px;">Level 3 -Task 1</h1>
+    <h2>1.Image Gallery</h2><br>
+    <div class="gallery">
+        <!-- <img src="../home.jpg"
+     alt="Home Image"
+     class="feature-img"
+     onclick="window.open(this.src, '_blank')"
+     style="cursor: zoom-in;"> -->
+        <img src="../img1.png" alt="img1" tabindex="0">
+        <img src="../hiring.jpg" alt="img2" tabindex="0">
+        <img src="../img2.jpg" alt="img3" tabindex="0">
+    </div>
+
+    <h2>2. Automatic Image Slideshow</h2>
+        <div class="slides">
+            <img src="../img.avif" alt="slide1">
+            <img src="../img1.png" alt="slide2">
+            <img src="../img2.jpg" alt="slide3">
+        </div>
+    
+</body>
+</html>

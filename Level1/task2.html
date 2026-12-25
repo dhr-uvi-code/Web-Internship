@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level-1 JavaScript Task</title>
+   <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    
+   <style>
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #c8daf5;
+        color: #222222;
+        margin: 0;
+        padding: 0;
+    }
+    ul.nav {
+        background-color:#213e6e;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+        list-style: none;
+        width: 100%;
+    }
+    ul.nav li{
+        float:left;
+    }
+    ul.nav li img{
+        width: 130px;
+        height:60px;
+        object-fit: cover;
+    }
+
+    ul.nav li a{
+        display: block;
+        color:#ffffff;
+        text-decoration: none;
+        text-align: center;
+        padding:14px 16px;
+    }
+    ul.nav li a:hover:not(.active){
+        background-color: #c63030;
+        text-decoration: underline;
+    }
+    ul.nav li a.active{
+        background-color:rgb(20, 183, 220);
+    }
+    h1{
+        text-align: center;
+        margin-top: 20px;
+    }
+    .card{
+        background-color: #ffffff;
+        /* padding: 20px; */
+        border-radius: 8px;
+        /* margin-bottom: 20px; */
+        border: 1px solid #e2e8f0;
+        max-width: 650px;
+        margin: 25px auto;
+        padding: 20px;
+    }
+    h2{
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+    button{
+        padding: 10px 16px;
+        font-size:15px;
+        border: none;
+        cursor: pointer;
+        background-color: #2563eb;
+        color:aliceblue;
+    }
+    input{
+        padding: 8px 10px;
+        font-size:15px;
+        width:140px;
+        margin-right: 8px;
+        border:1px solid #cdb5e1;
+        border-radius: 6px;
+    }
+    #sumres{
+        margin-top: 12px;
+        font-weight: bold;
+        color:#0f766e;
+    }
+   </style> 
+   <ul class="nav">
+        <li><img src="../logo.png" alt="image can't display"></li>
+        <li><a href="task1.html" class="active">Home</a></li>
+        <li><a href="../Level3/task.html">Level 3</a></li>
+
+    </ul>
+
+
+   <h1>JavaScript- Level-1 Task 2</h1>
+   <!-- 1.color changing -->
+   <section class="card">
+    <h2>Before Color Changing</h2>
+    <button id="btncolor" onclick="changecolor()" type="button" >Change Color</button>
+    <!-- <h3>:After Color Changing:</h3>
+    <button id="btncolor"  type="button">Color Change</button> -->
+   </section>
+
+   <!-- 2.time-based greeting alert -->
+   <section class="card">
+   <h2>Time-Based Greeting Alert</h2>
+   <button id="btn" type="button" onclick="showGreeting()">Show The Time</button>
+   </section> 
+
+   <!-- 3.two number additions -->
+    <section class="card">
+        <h2>two Number Addition:</h2>
+        <input type="number" id="num1" placeholder="First Number:"required>
+        <input type="number" id="num2" placeholder="Second Number:" required>
+        <button  type="button" onclick="addsum()">Addition</button>
+        <p id="sumres">Result will appear here!.</p>
+    </section>
+    <script src="task.js"></script>
+</body>
+</html>

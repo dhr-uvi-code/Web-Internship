@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+    <!-- Navigation Menu -->
+    <ul class="nav">
+        <li>
+            <img src="../logo.png" alt="Logo" class="logo">
+        </li>
+        <li><a href="task1.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="task2.html">Task2</a></li>
+    </ul>
+
+    <!-- Main Content -->
+    <main class="contents">
+        <h1>Welcome To Cognifyz Web Page</h1>
+        <p>
+            Cognifyz Technologies focuses on Data Science,
+            AI, Machine Learning and Data Analytics while
+            offering training and internships.
+
+            I built this page using clean and basic HTML and CSS.
+        </p>
+        <!-- Home Image -->
+        <img src="../home.jpg"alt="Home Image" class="feature-img">
+ <!-- Message Form -->
+        <section class="form-box">
+            <form onsubmit="sumres(event)">
+                <label for="usernote">Quick Message</label>
+                <input type="text" id="usernote" placeholder="Type something here..." required>
+                <button type="submit">Submit</button>
+            </form>
+            <!-- Display Result -->
+            <div id="res"></div>
+        </section>
+    </main>
+    <!-- JavaScript -->
+    <script>
+
+        function sumres(event) {
+            event.preventDefault();
+            let input = document.getElementById("usernote").value;
+            document.getElementById("res").innerText =
+                "Your Message: " + input;
+        }
+    </script>
+
+</body>
+</html>

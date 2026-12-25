@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level3 Task2</title>
+   <style> 
+    /* Basic Styling */
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        background-color:#bdffac;
+        color: #222222;
+    }
+
+    /* Header Section */
+    header {
+        background-color:#7dfb5d;
+        color: #222222;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    header h1 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    header p {
+        font-size: 16px;
+        max-width: 650px;
+        margin: 0 auto 22px auto;
+    }
+
+    /* Apply Button */
+    .cta-btn {
+        display: inline-block;
+        background-color: #4caf50;
+        color: white;
+        text-decoration: none;
+        padding: 10px 25px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    .cta-btn:hover {
+        background-color: #0f766e;
+    }
+
+    /* Main Content */
+    main {
+        max-width: 750px;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    /* Cards */
+    .card {
+        background-color: #ffffff;
+        padding: 22px;
+        border-radius: 8px;
+        margin-bottom: 22px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+
+    /* Section Headings */
+    section h2 {
+        font-size: 21px;
+        color: #213e6e;
+        margin-bottom: 12px;
+    }
+
+    section label {
+        display: block;
+        font-size: 20px;
+        font-weight: bold;
+        color: #213e6e;
+        margin-bottom: 10px;
+    }
+
+    section p {
+        color: #444444;
+        margin-bottom: 10px;
+    }
+
+    /* Lists */
+    section ul {
+        padding-left: 25px;
+    }
+
+    section ul li {
+        margin-bottom: 10px;
+        color: #444444;
+    }
+
+    /* Application Form */
+    .apply-box form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .apply-box input {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        outline: none;
+    }
+
+    .apply-box input:focus {
+        border-color: #2563eb;
+    }
+
+    /* Submit Button */
+    .apply-box button {
+        width: fit-content;
+        padding: 11px 25px;
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .apply-box button:hover {
+        background-color: #213e6e;
+    }
+
+    /* Form Result */
+    #msg {
+        margin-top: 15px;
+        color: #0f766e;
+        font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #229106;
+        color:white;
+        text-align: center;
+        padding: 22px 15px;
+        margin-top: 35px;
+    }
+
+    footer p {
+        margin-bottom: 5px;
+        font-size: 15px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+
+        header {
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 23px;
+        }
+
+        main {
+            margin: 20px auto;
+            padding: 0 12px;
+        }
+
+        .card {
+            padding: 17px;
+        }
+
+        section h2 {
+            font-size: 19px;
+        }
+
+        .apply-box button {
+            width: 100%;
+        }
+
+        footer {
+            font-size: 13px;
+        }
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1>Web Developer Internship Opportunities at Cognifyz Technologies</h1>
+        <a href="#apply-section" class="cta-btn">Apply Now</a>
+    </header>
+
+    <main>
+        <section class="card">
+            <label for="">Brief Introduction About The Internships:</label>
+            <p>This is a 1-Month Virtual Web Development Internship designed for students and beginners 
+                who want to build responsive websites and interactive web pages.</p>
+        </section>
+        <section class="card">
+            <h2>Highlights:</h2>
+            <ul><li>Thank you so much for giving me this opportunity.</li>
+                <li><strong>Real-World Project Experience:</strong> I can gain practical experience.</li>
+
+                <li><strong>Flexible Remote Schedule:</strong> I can build forms, galleries and landing web pages.</li>
+
+                <li><strong>Skills Growth &amp; Certification:</strong> Receive an official internship completion certificate after finishing the required tasks.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Desired Skills &amp; Qualifications:</h2>
+            <ul>
+                <li>Basic Knowledge of <strong>HTML5 ,CSS ,JavaScript</strong>.</li>
+                <li>Understanding and responsive layouts for mobile and desktop screens.</li>
+                <li>Eagerness to learn , debug code,and build clean user interfaces.</li>
+            </ul>
+        </section>
+        <section class="card apply-box" id="apply-section">
+            <h2>Quick Interest Form:</h2>
+            <form action="" method="post" onsubmit="submitform(event)">
+                <input type="text" id="applicantname" placeholder="Your Full Name:" required>
+                <input type="email" id="applicantemail" placeholder="Your Email Address:" required>
+                <button type="submit">Apply Now</button>
+            </form>
+            <p id="msg"></p>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Cognifyz Technologies</strong>- Where Data Meets Intelligence</p>
+        <p>Email:support@cognifyz.com | Website: www.cognifyz.com</p>
+    </footer>
+    <script>
+        function submitform(event){
+            event.preventDefault();
+            const name= document.getElementById("applicantname").value;
+            document.getElementById("msg").textContent=
+            `Thank you ${name} ! Your application details have been recorded.`;
+
+
+        }
+    </script>
+</body>
+</html>
